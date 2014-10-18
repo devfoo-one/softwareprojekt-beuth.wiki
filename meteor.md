@@ -1,7 +1,25 @@
 meteor
 ======
 
+## Grundlagen
+
+### empfohlene Ordnerstruktur
+
+- `/server` code only runs on the server
+- `/client` code only runs on the client
+- `/lib` gets loaded before anything else
+- `/public` static assets (images, fonts ...)
+- Any `main.*` file is loaded after everything else
+
+*everything else runs on server and client*
+
+### Templates
+
+Die meteor Template Engine nennt sich wohl Spacebars. [Hier ist die Doku dazu](https://github.com/meteor/meteor/blob/devel/packages/spacebars/README.md)
+
 ## Notizen zu [Discover Meteor - Learn how to build real-time JavaScript web apps ...](https://www.discovermeteor.com/)
+
+
 
 ### meteorite wird seid Node 0.9.0 nicht mehr benötigt
 
