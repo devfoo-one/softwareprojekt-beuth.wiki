@@ -158,6 +158,10 @@ Routing dient dazu spezielle Informationen aus der URL zu extrahieren. Beispiel 
 
 > We’d like these pages to be accessible via a permalink, a URL of the form `http://myapp.com/posts/xyz` (where `xyz` is a MongoDB `_id` identifier) that is unique to each post.
 
+### Routing mit Iron-Router
+
+[Iron.Router - GitHub Pages](http://eventedmind.github.io/iron-router/)
+
 ---
 
 Notizen zu [Discover Meteor - Learn how to build real-time JavaScript web apps ...](https://www.discovermeteor.com/)
