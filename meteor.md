@@ -99,11 +99,17 @@ kein `title` und `domain` definiert werden, hat das Template die Daten vom über
 
 Die Collection auf der Server-Seite entspricht der Collection in der Datenbank und stellt das API zur Datenbank zur Verfügung, während die Collection auf der Client Seite (genannt MiniMongo) einer Teilmenge der realen Datenbank darstellt.
 
-#### Erzeugen
+#### Benutzung
 
 ```javascript
 Posts = new Meteor.Collection('posts');
+Posts.find().count(); // Anzahl der Objekte
+Posts.find();  // LocalCollection Cursor
+Posts.find().fetch(); // Alle Daten aus der Collection
+Posts.insert({title: "new post"}); // neues Objekt hinzufügen
 ```
+
+-	`meteor reset` löscht die Datenbank und setzt das Projekt zurück
 
 Notizen zu [Discover Meteor - Learn how to build real-time JavaScript web apps ...](https://www.discovermeteor.com/)
 --------------------------------------------------------------------------------------------------------------------
