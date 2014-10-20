@@ -4,7 +4,7 @@ MongoDB
 Benutzung
 ---------
 
-(mit der Collection `foo`)
+*mit der Collection `foo` über die Konsole*
 
 ### Objekt der Collection hinzufügen
 
