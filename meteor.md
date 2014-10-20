@@ -86,15 +86,20 @@ kein `title` und `domain` definiert werden, hat das Template die Daten vom über
 
 ### Collections
 
-```javascript
-Posts = new Meteor.Collection('posts');
-```
+#### Generelles
 
 -	meteor startet eine MongoDB im Hintergrund
+	-	Konsole kann via `meteor mongo` aufgerufen werden
 -	eine Collection hält Daten für ***alle*** Benutzer gleichzeitig
 	-	kein Sessionbezug
 -	wenn die Collection nicht innerhalb der Ordner `/client` oder `/server` initialisiert wird steht sie beiden Komponenten zur Verfügung
--	Das Schlüsselwort `var` limitiert den Scope des Objekts auf die aktuelle Datei. Ohne `var` ist es in allen Dateien verfügbar
+-	Das Schlüsselwort `var` limitiert den Scope des Objekts auf die aktuelle Datei. Ohne `var` ist es in der kompletten App verfügbar
+
+#### Erzeugen
+
+```javascript
+Posts = new Meteor.Collection('posts');
+```
 
 Notizen zu [Discover Meteor - Learn how to build real-time JavaScript web apps ...](https://www.discovermeteor.com/)
 --------------------------------------------------------------------------------------------------------------------
