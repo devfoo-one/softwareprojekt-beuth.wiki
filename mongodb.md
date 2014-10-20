@@ -14,6 +14,10 @@ db.foo.insert({title: "A new post"});
 
 ### Objekte auslesen
 
+```
+db.foo.find(criteria, projection)
+```
+
 #### Alle Objekte
 
 ```

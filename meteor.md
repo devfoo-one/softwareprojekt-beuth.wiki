@@ -10,11 +10,15 @@ Grundlagen
 -	`/client` code only runs on the client
 -	`/lib` gets loaded before anything else
 -	`/public` static assets (images, fonts ...)
+-	`/private` static assets, server only
 -	Any `main.*` file is loaded after everything else
 
-*everything else runs on server and client*
+> everything else runs on server and client
 
-### Templates
+Templates
+---------
+
+> ... Template sections, on the other hand, are converted into JavaScript functions, available under the Template namespace. It's a really convenient way to ship HTML templates to the client...
 
 Die meteor Template Engine nennt sich wohl Spacebars. [Hier ist die Doku dazu](https://github.com/meteor/meteor/blob/devel/packages/spacebars/README.md)
 
@@ -84,9 +88,10 @@ Template.postItem.helpers({
 
 kein `title` und `domain` definiert werden, hat das Template die Daten vom übergeordneten Template.
 
-### Collections
+Collections
+-----------
 
-#### Generelles
+### Generelles
 
 -	meteor startet eine MongoDB im Hintergrund
 	-	Konsole kann via `meteor mongo` aufgerufen werden
@@ -95,11 +100,11 @@ kein `title` und `domain` definiert werden, hat das Template die Daten vom über
 -	wenn die Collection nicht innerhalb der Ordner `/client` oder `/server` initialisiert wird steht sie beiden Komponenten zur Verfügung
 -	Das Schlüsselwort `var` limitiert den Scope des Objekts auf die aktuelle Datei. Ohne `var` ist es in der kompletten App verfügbar
 
-##### Mongo vs. MiniMongo
+#### Mongo vs. MiniMongo
 
 Die Collection auf der Server-Seite entspricht der Collection in der Datenbank und stellt das API zur Datenbank zur Verfügung, während die Collection auf der Client Seite (genannt MiniMongo) einer Teilmenge der realen Datenbank darstellt.
 
-#### Benutzung
+### Benutzung
 
 ```javascript
 Posts = new Meteor.Collection('posts');
@@ -111,9 +116,9 @@ Posts.insert({title: "new post"}); // neues Objekt hinzufügen
 
 -	`$ meteor reset` löscht die Datenbank und setzt das Projekt zurück
 
-##### Subscribe
+#### Subscribe
 
-Per Default ist das meteor-Package `autopublish` aktiv, welches jede Collection ins Frontend lädt. Die Collection wird dann ungefragt an alle Clients verteilt. Dies lässt sich durch
+Per default ist das meteor-Package `autopublish` aktiv, welches jede Collection ins Frontend lädt. Die Collection wird dann ungefragt an alle Clients verteilt. Dies lässt sich durch
 
 ```bash
 $ meteor remove autopublish
@@ -134,6 +139,26 @@ Meteor.publish('posts', function() {
 Meteor.subscribe('posts');
 // ----------------------
 ```
+
+In diesem Beispiel wird allerdings eine komplette Kopie der Datenbank an den Client geschickt. Das ist sicherheits- und performancetechnisch doof. Deshalb kann man im serverseitigen `Meteor.publish()` eine Selektion einbauen.
+
+```javascript
+// on the server
+Meteor.publish('posts', function(author) {
+return Posts.find({flagged: false, author: author});
+});
+// on the client
+Meteor.subscribe('posts', 'bob-smith');
+```
+
+Routing
+-------
+
+Routing dient dazu spezielle Informationen aus der URL zu extrahieren. Beispiel hierfür ist:
+
+> We’d like these pages to be accessible via a permalink, a URL of the form `http://myapp.com/posts/xyz` (where `xyz` is a MongoDB `_id` identifier) that is unique to each post.
+
+---
 
 Notizen zu [Discover Meteor - Learn how to build real-time JavaScript web apps ...](https://www.discovermeteor.com/)
 --------------------------------------------------------------------------------------------------------------------
