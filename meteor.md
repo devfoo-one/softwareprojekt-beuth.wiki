@@ -82,13 +82,19 @@ Template.postItem.helpers({
 });
 ```
 
-kein `title` und `domain` definiert werden hat das Template die Daten vom übergeordneten Template.
+kein `title` und `domain` definiert werden, hat das Template die Daten vom übergeordneten Template.
 
 ### Collections
 
 ```javascript
 Posts = new Meteor.Collection('posts');
 ```
+
+-	meteor startet eine MongoDB im Hintergrund
+-	eine Collection hält Daten für ***alle*** Benutzer gleichzeitig
+	-	kein Sessionbezug
+-	wenn die Collection nicht innerhalb der Ordner `/client` oder `/server` initialisiert wird steht sie beiden Komponenten zur Verfügung
+-	Das Schlüsselwort `var` limitiert den Scope des Objekts auf die aktuelle Datei. Ohne `var` ist es in allen Dateien verfügbar
 
 Notizen zu [Discover Meteor - Learn how to build real-time JavaScript web apps ...](https://www.discovermeteor.com/)
 --------------------------------------------------------------------------------------------------------------------
