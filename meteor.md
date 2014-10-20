@@ -109,7 +109,31 @@ Posts.find().fetch(); // Alle Daten aus der Collection
 Posts.insert({title: "new post"}); // neues Objekt hinzufügen
 ```
 
--	`meteor reset` löscht die Datenbank und setzt das Projekt zurück
+-	`$ meteor reset` löscht die Datenbank und setzt das Projekt zurück
+
+##### Subscribe
+
+Per Default ist das meteor-Package `autopublish` aktiv, welches jede Collection ins Frontend lädt. Die Collection wird dann ungefragt an alle Clients verteilt. Dies lässt sich durch
+
+```bash
+$ meteor remove autopublish
+```
+
+entfernen. Jetzt muss die Collection vom Server published, und vom Client subscribed werden
+
+Bsp:
+
+```javascript
+// --- server/publications.js ---
+Meteor.publish('posts', function() {
+  return Posts.find();
+});
+// ------------------------------
+
+// --- client/main.js ---
+Meteor.subscribe('posts');
+// ----------------------
+```
 
 Notizen zu [Discover Meteor - Learn how to build real-time JavaScript web apps ...](https://www.discovermeteor.com/)
 --------------------------------------------------------------------------------------------------------------------
