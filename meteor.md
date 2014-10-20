@@ -167,16 +167,24 @@ Notizen zu [Discover Meteor - Learn how to build real-time JavaScript web apps .
 
 Auf Seite 11 wird empfohlen das npm-package meteorite zu installieren. Laut der Doku zu meteorite wird das allerdings nicht mehr benötigt. Es sieht auf den ersten Blick erstmal so aus als ob es keinen wirklichen Unterschied gibt ob man das Projekt mit
 
-```
-mrt create microscope
+```bash
+$ mrt create microscope
 ```
 
 oder
 
-```
-meteor create microscope
+```bash
+$ meteor create microscope
 ```
 
 anlegt.
 
 Auf Seite 12 wird durch `mrt add bootstrap` ein [Atmosphere](https://atmospherejs.com)-Bootstrap-Package installiert. Das lässt sich ohne `mrt` via `meteor add bootstrap` tun.
+
+### iron-router ohne mrt installieren
+
+[iron:router package | Atmosphere](https://atmospherejs.com/iron/router)
+
+```bash
+$ meteor add iron:router
+```
