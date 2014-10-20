@@ -37,8 +37,4 @@ meteor create microscope
 
 anlegt.
 
-Auf Seite 12 wird durch `
-mrt add bootstrap`
-
-ein [Atmosphere](https://atmospherejs.com)-Bootstrap-Package installiert. Das lässt sich ohne `mrt` via `
-meteor add bootstrap` tun.
+Auf Seite 12 wird durch `mrt add bootstrap` ein [Atmosphere](https://atmospherejs.com)-Bootstrap-Package installiert. Das lässt sich ohne `mrt` via `meteor add bootstrap` tun.
