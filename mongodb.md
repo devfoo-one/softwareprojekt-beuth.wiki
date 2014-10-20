@@ -9,7 +9,7 @@ Benutzung
 ### Objekt der Collection hinzufügen
 
 ```
-db.posts.insert({title: "A new post"});
+db.foo.insert({title: "A new post"});
 ```
 
 ### Objekte auslesen
