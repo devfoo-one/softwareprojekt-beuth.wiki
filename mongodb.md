@@ -14,8 +14,8 @@ db.posts.insert({title: "A new post"});
 
 ### Objekte auslesen
 
+#### Alle Objekte
+
 ```
 db.foo.find();
 ```
-
-#### Alle Objekte
