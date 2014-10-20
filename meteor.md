@@ -18,6 +18,78 @@ Grundlagen
 
 Die meteor Template Engine nennt sich wohl Spacebars. [Hier ist die Doku dazu](https://github.com/meteor/meteor/blob/devel/packages/spacebars/README.md)
 
+Generell kann man die Template Tags in irgend welchen `.html` Dokumenten verwenden und in anderen `.js` Dateien dann die Helper zu dem jeweiligen Template definieren.
+
+Beispiel-Template:
+
+```html
+<template name="postsList">
+  <div class="posts">
+    {{#each posts}}
+      {{> postItem}}
+    {{/each}}
+  </div>
+</template>
+```
+
+Beispiel Helper für `postsList`:
+
+```
+var postsData = [
+    {
+        title: 'Introducing Telescope',
+        author: 'Sacha Greif',
+        url: 'http://sachagreif.com/introducing-telescope/'
+    },
+    {
+        title: 'Meteor',
+        author: 'Tom Coleman',
+        url: 'http://meteor.com'
+    },
+    {
+        title: 'The Meteor Book',
+        author: 'Tom Coleman',
+        url: 'http://themeteorbook.com'
+    }
+];
+
+Template.postsList.helpers({
+    posts: postsData
+});
+```
+
+innerhalb von `<template name="postsList">` wird ein anderes Template `postItem` angesprochen.
+
+```html
+<template name="postItem">
+  <div class="post">
+    <div class="post-content">
+      <h3><a href="{{url}}">{{title}}</a><span>{{domain}}</span></h3>
+    </div>
+  </div>
+</template>
+```
+
+da `postItem` innerhalb von `postList` ausgeführt wird erhält es automatisch auch die Helper von `postList`. Das bedeutet obwohl im dazugehörigen Helper:
+
+```javascript
+Template.postItem.helpers({
+  domain: function() {
+    var a = document.createElement('a');
+    a.href = this.url;
+    return a.hostname;
+  }
+});
+```
+
+kein `title` und `domain` definiert werden hat das Template die Daten vom übergeordneten Template.
+
+### Collections
+
+```javascript
+Posts = new Meteor.Collection('posts');
+```
+
 Notizen zu [Discover Meteor - Learn how to build real-time JavaScript web apps ...](https://www.discovermeteor.com/)
 --------------------------------------------------------------------------------------------------------------------
 
