@@ -95,6 +95,10 @@ kein `title` und `domain` definiert werden, hat das Template die Daten vom über
 -	wenn die Collection nicht innerhalb der Ordner `/client` oder `/server` initialisiert wird steht sie beiden Komponenten zur Verfügung
 -	Das Schlüsselwort `var` limitiert den Scope des Objekts auf die aktuelle Datei. Ohne `var` ist es in der kompletten App verfügbar
 
+##### Mongo vs. MiniMongo
+
+Die Collection auf der Server-Seite entspricht der Collection in der Datenbank und stellt das API zur Datenbank zur Verfügung, während die Collection auf der Client Seite (genannt MiniMongo) einer Teilmenge der realen Datenbank darstellt.
+
 #### Erzeugen
 
 ```javascript
