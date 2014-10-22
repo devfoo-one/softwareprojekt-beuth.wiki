@@ -13,23 +13,21 @@ Technologien
 Fragen?
 -------
 
-#### ist ein Modulframework wie `require.js` noch erforderlich oder reicht meteor an sich?
+-	ist ein Modulframework wie `require.js` noch erforderlich oder reicht meteor an sich?
 
-#### Rechte für JIRA (z.B. Issues löschen...)
+-	Rechte für JIRA (z.B. Issues löschen...)
 
-#### kriegen wir das github-repo an JIRA geknüpft?
+-	kriegen wir das github-repo an JIRA geknüpft?
 
-#### gibt es Infrastruktur zum deployen?
+-	gibt es Infrastruktur zum deployen?
 
-#### gibt es CI Tools?
+-	gibt es CI Tools?
 
-#### git branches Einteilung?
+-	git branches Einteilung?
 
-Zu Beginn:
+	Zu Beginn:
 
--	release
--	development
+	-	release
+	-	development ?
 
-?
-
-#### Welche Lizenz?
+-	Welche Lizenz?

@@ -1,28 +1,28 @@
 Codestyle
 =========
 
-### - 4 Zeichen Einrückung (SPACES!!!!!!!1111) **ROBIN!!!!**
+-	4 Zeichen Einrückung (SPACES!!!!!!!1111) **ROBIN!!!!**
 
-### - JSDoc Comments
+-	JSDoc Comments
 
-[Use JSDoc: Index](http://usejsdoc.org/)
+	[Use JSDoc: Index](http://usejsdoc.org/)
 
-### - Comments und Commits in Englisch
+-	Comments und Commits in Englisch
 
-### - Leerzeichen um Operatoren
+-	Leerzeichen um Operatoren
 
-Bsp:
+	Bsp:
 
-```javascript
-if (variable == 7 + 5) {
-    console.log("bla");
-}
-```
+	```javascript
+	if (variable == 7 + 5) {
+	    console.log("bla");
+	}
+	```
 
-### - Dateinamen
+-	Dateinamen
 
 -	Klein und mit Unterstrich
 
-```
-this_is_foo.js
-```
+	```
+	this_is_foo.js
+	```
