@@ -1,3 +1,8 @@
+Generelles
+==========
+
+[[Codestyle|codestyle]]
+
 Techniken / Tools
 =================
 
@@ -9,3 +14,4 @@ Sprints
 =======
 
 -	[[Sprint 0|sprint_0]]
+-	[[Sprint 1|sprint_1]]

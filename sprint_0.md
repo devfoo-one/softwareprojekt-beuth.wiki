@@ -25,6 +25,11 @@ Fragen?
 
 ### git branches Einteilung?
 
+Zu Beginn:
+
 -	release
 -	development
--
+
+?
+
+### Welche Lizenz?
