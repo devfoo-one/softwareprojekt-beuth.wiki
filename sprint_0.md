@@ -22,3 +22,9 @@ Fragen?
 ### gibt es Infrastruktur zum deployen?
 
 ### gibt es CI Tools?
+
+### git branches Einteilung?
+
+-	release
+-	development
+-
