@@ -81,5 +81,5 @@ Feedback
 -	TravisCI integrieren
 -	heroku zum laufen kriegen
 -	git-flow anschauen
--	[Scrum-Primer]((http://www.scrumprimer.org/)) anschauen
+-	[Scrum-Primer](http://www.scrumprimer.org/) anschauen
 -	erster "echter" Sprint wird Sprint2
