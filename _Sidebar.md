@@ -1,14 +1,16 @@
 Generelles
 ==========
 
-[[Codestyle|codestyle]]
+-	[[Codestyle|general_codestyle]]
 
-Techniken / Tools
-=================
+Technologien / Tools
+====================
 
 -	[[NodeJS|nodejs]]
 -	[[meteor|meteor]]
 -	[[MongoDB|mongodb]]
+-	[[TravisCI|travisci]]
+-	[[Heroku|heroku]]
 
 Sprints
 =======
