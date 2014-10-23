@@ -34,6 +34,8 @@ Fragen?
 
 -	gibt es CI Tools?
 
+	-	[Travis CI: Continuous Integration and Deployment That Just Works](https://travis-ci.com/)
+
 -	git branches Einteilung?
 
 	Zu Beginn:
@@ -42,3 +44,13 @@ Fragen?
 	-	development ?
 
 -	Welche Lizenz?
+
+Feedback
+--------
+
+### Sprint Meeting Agenda
+
+1.	Sprint Review (Demo des letzten Sprints)
+2.	Sprint Retrospektive (Was ist gut gelaufen, was geht besser, was ist nicht so gut gelaufen?)
+3.	Sprint Planung des nächsten Sprints
+	-	Welche Elemente des Backlogs schaffen wir im nächsten Sprint
