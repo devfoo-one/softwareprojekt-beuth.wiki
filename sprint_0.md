@@ -14,7 +14,7 @@ Technologien
 Fragen?
 -------
 
--	ist ein Modulframework wie `require.js` noch erforderlich oder reicht meteor an sich?
+-	**ist ein Modulframework wie `require.js` noch erforderlich oder reicht meteor an sich?**
 
 	-	generell wird wohl eh von node das komplette js Zeugs beim start geladen
 	-	Die Ladereihenfolge ist auch festgelegt
@@ -22,28 +22,25 @@ Fragen?
 		-	je tiefer der Ordner desto eher wird geladen
 		-	dann alphabetisch
 
--	Rechte für JIRA (z.B. Issues löschen...)
+-	**Rechte für JIRA (z.B. Issues löschen...)**
 
 	-	aaaand its done.
 
--	kriegen wir das github-repo an JIRA geknüpft?
+-	**kriegen wir das github-repo an JIRA geknüpft?**
 
 	-	Daniel kümmert sich darum
 
--	gibt es Infrastruktur zum deployen?
+-	**gibt es Infrastruktur zum deployen?**
 
--	gibt es CI Tools?
+-	**gibt es CI Tools?**
 
 	-	[Travis CI: Continuous Integration and Deployment That Just Works](https://travis-ci.com/)
 
--	git branches Einteilung?
+-	**git branches Einteilung?**
 
-	Zu Beginn:
+	-	[Git-Workflows und -Tutorials | Atlassian](https://www.atlassian.com/de/git/workflows)
 
-	-	release
-	-	development ?
-
--	Welche Lizenz?
+-	**Welche Lizenz?**
 
 Feedback
 --------
