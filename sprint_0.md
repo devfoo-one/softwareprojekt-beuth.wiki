@@ -9,6 +9,7 @@ Technologien
 -	JQuery
 -	JQueryUI
 -	Planungstool JIRA
+-	github
 
 Fragen?
 -------
