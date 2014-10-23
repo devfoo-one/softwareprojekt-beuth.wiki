@@ -15,6 +15,12 @@ Fragen?
 
 -	ist ein Modulframework wie `require.js` noch erforderlich oder reicht meteor an sich?
 
+	-	generell wird wohl eh von node das komplette js Zeugs beim start geladen
+	-	Die Ladereihenfolge ist auch festgelegt
+
+		-	je tiefer der Ordner desto eher wird geladen
+		-	dann alphabetisch
+
 -	Rechte für JIRA (z.B. Issues löschen...)
 
 -	kriegen wir das github-repo an JIRA geknüpft?
