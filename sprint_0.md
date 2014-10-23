@@ -42,6 +42,9 @@ Fragen?
 
 -	**Welche Lizenz?**
 
+	-	Daniel empfiehlt MIT - Lizenz
+	-	[The MIT License (MIT) | Open Source Initiative](http://opensource.org/licenses/MIT)
+
 Feedback
 --------
 
