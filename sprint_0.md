@@ -32,6 +32,8 @@ Fragen?
 
 -	**gibt es Infrastruktur zum deployen?**
 
+	-	[Third-Party Buildpacks | Heroku Dev Center](https://devcenter.heroku.com/articles/third-party-buildpacks)
+
 -	**gibt es CI Tools?**
 
 	-	[Travis CI: Continuous Integration and Deployment That Just Works](https://travis-ci.com/)
@@ -49,9 +51,23 @@ Fragen?
 Feedback
 --------
 
-### Sprint Meeting Agenda
+### Sprint Meeting Agenda (generell)
 
 1.	Sprint Review (Demo des letzten Sprints)
 2.	Sprint Retrospektive (Was ist gut gelaufen, was geht besser, was ist nicht so gut gelaufen?)
 3.	Sprint Planung des nächsten Sprints
 	-	Welche Elemente des Backlogs schaffen wir im nächsten Sprint
+
+### Feedback Sprint 0
+
+#### Sprint Review
+
+-	Antworten und Entscheidungen siehe oben
+
+#### Sprint Retrospektive
+
+*diesmal ausgelassen*
+
+#### Sprint Planung Sprint 1
+
+-	Festlegung: 14 tägige Sprints
