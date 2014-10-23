@@ -28,6 +28,8 @@ Fragen?
 
 -	kriegen wir das github-repo an JIRA geknüpft?
 
+	-	Daniel kümmert sich darum
+
 -	gibt es Infrastruktur zum deployen?
 
 -	gibt es CI Tools?
@@ -40,6 +42,3 @@ Fragen?
 	-	development ?
 
 -	Welche Lizenz?
-
-Feedback
---------
