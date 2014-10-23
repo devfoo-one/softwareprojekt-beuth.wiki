@@ -58,7 +58,7 @@ Feedback
 3.	Sprint Planung des nächsten Sprints
 	-	Welche Elemente des Backlogs schaffen wir im nächsten Sprint
 
-### Feedback Sprint 0
+### Feedback Sprint0
 
 #### Sprint Review
 
@@ -68,6 +68,16 @@ Feedback
 
 *diesmal ausgelassen*
 
-#### Sprint Planung Sprint 1
+#### Sprint Planung Sprint1
 
 -	Festlegung: 14 tägige Sprints
+
+##### weiteres Vorgehen
+
+-	Daniel legt Epics und Userstorys mit Akzeptanzkriterien an
+-	Einarbeitung meteor
+-	TravisCI integrieren
+-	heroku zum laufen kriegen
+-	git-flow anschauen
+-	[Scrum-Primer]((http://www.scrumprimer.org/)) anschauen
+-	erster "echter" Sprint wird Sprint2
