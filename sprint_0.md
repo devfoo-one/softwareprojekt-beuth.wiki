@@ -23,6 +23,8 @@ Fragen?
 
 -	Rechte für JIRA (z.B. Issues löschen...)
 
+	-	aaaand its done.
+
 -	kriegen wir das github-repo an JIRA geknüpft?
 
 -	gibt es Infrastruktur zum deployen?
@@ -37,3 +39,6 @@ Fragen?
 	-	development ?
 
 -	Welche Lizenz?
+
+Feedback
+--------
