@@ -60,17 +60,19 @@ Feedback
 
 ### Feedback Sprint0
 
-#### Sprint Review
+#### 1. Sprint Review
 
 -	Antworten und Entscheidungen siehe oben
 
-#### Sprint Retrospektive
+#### 2. Sprint Retrospektive
 
 *diesmal ausgelassen*
 
-#### Sprint Planung Sprint1
+#### 3. Sprint Planung Sprint1
 
 -	Festlegung: 14 tägige Sprints
+-	Vor jedem Ticket wird ein Estimate abgegeben und am Ende wird verglichen wie weit man daneben lag
+	-	[Scrum Poker Tool - kreuzwerker GmbH](https://scpo.kreuzwerker.de/)
 
 ##### weiteres Vorgehen
 
