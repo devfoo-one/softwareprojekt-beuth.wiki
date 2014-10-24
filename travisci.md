@@ -22,3 +22,12 @@ Grundlagen
 
 Laika
 -----
+
+...
+
+Fragen
+------
+
+-	wie sinnvoll ist welche Integration?
+	-	nur builden (wenn ja wie?)
+	-	Unit Tests?
