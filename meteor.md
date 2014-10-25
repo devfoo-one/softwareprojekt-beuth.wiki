@@ -198,6 +198,36 @@ Controller werden benötigt wenn viele Templates die selben Parameter benutzen. 
 
 [Iron.Router - GitHub Pages](http://eventedmind.github.io/iron-router/)
 
+#### der `{{> yield}}` Helper
+
+Das Iron Router Package bringt einen speziellen Template - Helper mit. `{{> yield}}` sorgt dafür dass an dieser Stelle das, aktuell zur Route passende, Template eingefügt wird.
+
+#### very basic routing
+
+Im Buch wird empfohlen eine Datei `lib/router.js` anzulegen. Da der Inhalt des `/lib` Ordners vor allen anderen ausgeführt wird, empfiehlt es sich hier Konfigurationen anzulegen. In der Datei wird im ersten Schritt folgendes getan:
+
+```javascript
+// legt default Layout für alle Routen fest
+Router.configure({
+  layoutTemplate: 'layout'
+});
+
+// legt fest dass unter "/" die Route `postsList` aktiv werden soll
+Router.map(function(){
+  this.route('postsList',{path: '/'});
+});
+```
+
+> By default, Iron Router will look for a template with the same name as the route. In fact, **it will even look for a path based on the route name**, meaning that if we hadn’t defined a custom path (which we did by providing a path option in our route definition), our template would’ve been accessible at URL `/postsList` by default.
+
+Ein weiterer Vorteil von Routen ist dass man sie durch ihren Namen auch weiterverwenden kann... z.B. kann man einen Link auf das Ziel der aktuellen `postsList`-Route durch
+
+```html
+<a href="{{pathFor 'postsList'}}">Microscope</a>
+```
+
+erzeugen.
+
 ---
 
 Notizen zu [Discover Meteor - Learn how to build real-time JavaScript web apps ...](https://www.discovermeteor.com/)
