@@ -158,6 +158,42 @@ Routing dient dazu spezielle Informationen aus der URL zu extrahieren. Beispiel 
 
 > We’d like these pages to be accessible via a permalink, a URL of the form `http://myapp.com/posts/xyz` (where `xyz` is a MongoDB `_id` identifier) that is unique to each post.
 
+Ohne Routing könnte man, für den Fall dass statt `http://localhost:3000` z.b. `http://localhost:3000/foo/bar` eingegeben wird, kein gesondertes Verhalten definieren.
+
+### Grundlegende Begriffe
+
+#### Route
+
+Ist das gesamte Konstukt einer bestimmten Routings. Es sagt der Anwendung wohin gegangen und was getan werden soll sobald eine URL auftaucht.
+
+#### Path
+
+ist eine konkrete URL innerhalb der App. z.B. `/terms_of_service` oder `/search?keyword=foo`
+
+#### Segment
+
+Ein Segment eines Paths sind die einzelnen Teile zwischen den `/`
+
+#### Hooks
+
+Hooks sind Aktionen die vor oder nach einem Routing-Prozess ausgeführt werden sollen. Z.B. überprüfen ob der User genügend Rechte zum Anzeigen der Seite hat.
+
+#### Filters
+
+Filters sind Hooks die global für eine oder mehrere Routen konfiguriert werden
+
+#### Route Templates
+
+Jede Route muss auf ein Template zeigen. Sofern kein Template spezifiziert ist sucht der Router eins mit dem gleichen Namen wie die Route
+
+#### Layouts
+
+Layouts sind der HTML Code der das Template umschließt. Dieser ändert sich nicht.
+
+#### Controllers
+
+Controller werden benötigt wenn viele Templates die selben Parameter benutzen. Dann kann man, statt Code zu duplizieren, die Routen mit einem einzelnen Controller konfigurieren, der die Routing-Logik beinhaltet.
+
 ### Routing mit Iron-Router
 
 [Iron.Router - GitHub Pages](http://eventedmind.github.io/iron-router/)
