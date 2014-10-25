@@ -4,8 +4,6 @@ meteor
 Grundlagen
 ----------
 
-### empfohlene Ordnerstruktur
-
 -	`/server` code only runs on the server
 -	`/client` code only runs on the client
 -	`/lib` gets loaded before anything else
@@ -250,6 +248,10 @@ Wenn man das [spin package](https://atmospherejs.com/sacha/spin) installiert hat
   {{> spinner}}
 </template>
 ```
+
+#### dynamisches Routing
+
+**FILL ME**
 
 ---
 
