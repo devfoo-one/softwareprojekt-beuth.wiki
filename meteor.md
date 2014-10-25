@@ -223,10 +223,33 @@ Router.map(function(){
 Ein weiterer Vorteil von Routen ist dass man sie durch ihren Namen auch weiterverwenden kann... z.B. kann man einen Link auf das Ziel der aktuellen `postsList`-Route durch
 
 ```html
-<a href="{{pathFor 'postsList'}}">Microscope</a>
+<a href="{{pathFor 'postsList'}}">bla</a>
 ```
 
 erzeugen.
+
+#### auf Daten warten
+
+Mit Iron-Router kann man ein `loadingTemplate` definieren, welches greift solange eine bestimmte Funktion noch nicht ausgeführt ist.
+
+```javascript
+Router.configure({
+layoutTemplate: 'layout',
+loadingTemplate: 'loading',
+waitOn: function() { return Meteor.subscribe('posts'); }
+});
+
+// wird ausgeführt bevor das Routing aktiv wird
+Router.onBeforeAction('loading');
+```
+
+Wenn man das [spin package](https://atmospherejs.com/sacha/spin) installiert hat, kann man hiermit einen einfachen Spinner auf der Website erzeugen der den Ladevorgang verdeutlicht.
+
+```html
+<template name="loading">
+  {{> spinner}}
+</template>
+```
 
 ---
 
