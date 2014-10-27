@@ -277,6 +277,34 @@ Ok, jetzt wirds magisch. Im obrigen Beispiel wurde ja eine dynamische Route defi
 
 einen Link zur `postPage` erzeugen lässt **erkennt der Router automatisch das dafür wohl eine `id` benötigt wird und schaut im geladenen Datenkontext der `postPage` nach!**
 
+Sessions
+--------
+
+Im Session-Objekt kann man Daten speichern die nur in der aktuellen Sitzung erhalten bleiben. (Bis zum Browser-Reload, beim HotCode Reload bleiben die Daten erhalten) Das ganze ist reaktiv, d.h. wenn sich etwas ändert werden auch alle Helper aktualisiert und neu gerendert. Das Session - Objekt ist global verfügbar, d.h. Änderungen können von überall aus geschehen.
+
+```javascript
+Session.set('mySessionProperty','foo');
+Session.get('mySessionProperty');
+```
+
+Auf die Daten kann dann innerhalb des HTMLs mit `{{mySessionProperty}}` zugegriffen werden denn diese als [Template Helper](http://docs.meteor.com/#template_helpers) hinzugefügt wurden:
+
+```javascript
+Template.layout.helpers({
+  pageTitle: function() { return Session.get('pageTitle'); }
+});
+```
+
+### Autorun mit [`Deps`](http://manual.meteor.com/#deps-buildingauserinterface)
+
+```javascript
+Deps.autorun(function() {
+  alert(Session.get('message'));
+});
+```
+
+wird immer ausgeführt wenn sich an einer beteiligten Datenquelle etwas ändert.
+
 ---
 
 Notizen zu [Discover Meteor - Learn how to build real-time JavaScript web apps ...](https://www.discovermeteor.com/)
