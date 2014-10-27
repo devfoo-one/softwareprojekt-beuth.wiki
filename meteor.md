@@ -158,6 +158,8 @@ Routing dient dazu spezielle Informationen aus der URL zu extrahieren. Beispiel 
 
 Ohne Routing könnte man, für den Fall dass statt `http://localhost:3000` z.b. `http://localhost:3000/foo/bar` eingegeben wird, kein gesondertes Verhalten definieren.
 
+Via Routing können auch load-screens definiert werden, welche angezeigt werden solange auf Daten gewartet wird. Der Iron-Router bringt ebenfalls eine eigene Datenkontext Verwaltung mit. Das bedeutet Datenquellen können über den Router subscribed werden und die Daten stehen dann den geladenen Templates zur Verfügung.
+
 ### Grundlegende Begriffe
 
 #### Route
@@ -251,7 +253,29 @@ Wenn man das [spin package](https://atmospherejs.com/sacha/spin) installiert hat
 
 #### dynamisches Routing
 
-**FILL ME**
+Mit dynamischen Routen können Parameter aus den Segmenten des Path extrahiert werden, wie hier z.B. eine `id`
+
+```javascript
+Router.map(function(){
+  this.route('postsList',{path: '/'});
+  this.route('postPage', {
+    path: '/posts/:_id',
+    data: function() { return Posts.findOne(this.params._id); }
+  });
+});
+```
+
+die unter `data:` definierten Daten stehen dem geladenen Template dann direkt zur Verfügung. Die Daten können dann innerhalb des Templates via `this` angesprochen werden.
+
+#### dynamic named route helper
+
+Ok, jetzt wirds magisch. Im obrigen Beispiel wurde ja eine dynamische Route definiert. Wenn man jetzt via
+
+```
+<a href="{{pathFor 'postPage'}}"...
+```
+
+einen Link zur `postPage` erzeugen lässt **erkennt der Router automatisch das dafür wohl eine `id` benötigt wird und schaut im geladenen Datenkontext der `postPage` nach!**
 
 ---
 
