@@ -31,7 +31,7 @@ Scrum Team besteht aus 3 Parteien:
 
 ####Product Owner (PO):
 - verantwortlich für:
-    + Übertragung von Product Features in priorisierte Liste
+    * Übertragung von Product Features in priorisierte Liste
 -- Entscheidung wichtigste Items für nächsten Sprint
 -- Wert der Arbeit Return on Investment(ROI)
 - nur eine/n Product Owner
