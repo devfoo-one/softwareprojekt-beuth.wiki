@@ -101,4 +101,81 @@ Scrum Team besteht aus 3 Parteien:
 ####Actionable Size:
 - handhabbare Größe, bezogen auf Items
 
+##Sprint Planning
+
+- 2 Teile, „wie“ und „was“
+
+####Participants:
+- Teilnehmer:
+    - komplettes Scrum Team
+    - im zweiten Teil ist der PO optional
+
+
+####Sprint Planning Part One(was)
+- PO und Team begutachten die hoch priorisierten Items des Backlogs
+- Ziele und Kontext der Items → Team bekommt Einblick in die Gedanken des PO
+- was braucht der PO und warum wird es gebraucht
+- Sprint Goal kann festgelegt werden
+
+####Sprint Planning Part Two(wie) 
+- wie sollen die abgesprochenen Backlogeinträge implementiert werden
+- Team geht von oben nach unten Backlog und entscheidet wie viele der Items es im 	Sprint fertig stellen kann
+- Items mit niedriger Prio.  können mit Items hoher Prio. zusammengelegt werden
+- durch Story Points oder ähnliches Arbeitsaufwand abschätzen	
+
+####Sprint Goal
+- anvisiertes Ziel
+- etwas Fertiges liefern
+
+####Sprint Backlog
+- To Do Liste des Sprints
+
+####forecast
+- Prognose was bis zum nächsten Sprint Meeting voraussichtlich geschafft wird
+
+####Scrum Board
+- Übersichtsboard mit Arbeitsaufträgen, Verteilung etc. (bei uns JIRA)
+
+####Daily Scrum
+- 15 minütiges Meeting
+- jeden Morgen
+- alle Team Mitglieder auf neusten Stand bringen
+- evtl. Probleme mitteilen
+
+####Sprint Burndown Chart:
+- zeigt wie viel Arbeit noch zu tun ist bis zum Sprint Goal
+- idealerweise ein Graph der jeden Tag weiter nach unten zeigt
+
+## Sprint Review
+
+- Software live vorführen
+- keine Präsi/Folien
+- dient zum inspizieren und anpassen des Produktes
+
+
+##Sprint Retrospective 
+
+- Austausch über Prozesse und Arbeitsumgebung
+- was hat funktioniert, was nicht
+
+
+##weiteres
+
+####done
+- vollständig ein goal gelöst
+
+####Estimated Work Remaining
+- Schätzung der Rest Arbeitszeit für ein Item
+- nach jedem Arbeitstag aktualisiert
+
+####Increment
+- Produktfunktionalität die während des Sprints entwickelt wird
+
+####Stakeholder
+- jemand mit Interesse am Ergebnis des Projektes, weil er es bezahlt, einsetzen will etc.
+
+####Timebox
+- festgelegter Zeitraum der normalerweise nicht verlängert werden kann(z.B. Sprint Länge)
+
+
 
