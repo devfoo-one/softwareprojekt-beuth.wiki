@@ -31,9 +31,9 @@ Scrum Team besteht aus 3 Parteien:
 
 ####Product Owner (PO):
 - verantwortlich für:
-    * Übertragung von Product Features in priorisierte Liste
--- Entscheidung wichtigste Items für nächsten Sprint
--- Wert der Arbeit Return on Investment(ROI)
+    - Übertragung von Product Features in priorisierte Liste
+    - Entscheidung wichtigste Items für nächsten Sprint
+    - Wert der Arbeit Return on Investment(ROI)
 - nur eine/n Product Owner
 - kann der Kunde sein oder ein interner Mitarbeiter der die Rolle stellvertretend für eine Zielgruppe übernimmt
 
@@ -42,11 +42,11 @@ Scrum Team besteht aus 3 Parteien:
 - erstellt das vom PO vorgegebene Produkt
 - funktionsübergreifend, alle für das Produkt nötigen Expertisen sollten vorhanden sein
 - managed sich selbst
--- Aufgaben verteilung
--- wie viele von den vorgegebenen Items in einem Sprint erstellt werden
+    - Aufgaben verteilung
+    - wie viele von den vorgegebenen Items in einem Sprint erstellt werden
 - selbst lernend, Teammitglieder passen sich Aufgaben an und Entwickeln Fähigkeiten weiter/ neu
 
-###ScrumMaster:
+####ScrumMaster:
 - hilft Produktgruppe Scrum zu lernen/anzuwenden
 - nicht der Vorgesetzte
 - schützt vor äußeren Störungen
@@ -64,41 +64,41 @@ Scrum Team besteht aus 3 Parteien:
 - besteht/entwickelt sich über das gesamte Projekt
 - einzige Darstellung von allem was Team jemals liefern könnte
 - beinhaltet keine User Stories, sondern Items!!
--- Items können als User Stories oder ähnliches formuliert sein
+    - Items können als User Stories oder ähnliches formuliert sein
 - auf Kunden Mehrwert achten
 
-###Detailed appropriately:
+####Detailed appropriately:
 - höher priorisierte Items sollten detaillierter beschrieben werden
 - z.B. vorderen 10% des Backlogs gut analysierte kleine Items, Rest eher grob formuliert
 	
-###Estimated:
+####Estimated:
 - Aufwand und technisches Risiko geschätzt werden für jedes Item
 - möglichst nach jedem Sprint neue Schätzung → durch neue Infos genauer
 
-###Emergent:
+####Emergent:
 - nach jedem Sprint können Items im Backlog hinzugefügt, verfeinert, angepasst, herausgenommen werden
 - Product Owner passt also Backlog nach neuen Ideen Aktionen Einschätzungen immer wieder an
 
-###Prioritized:
+####Prioritized:
 - Items on Top vom Backlog sollen am höchsten priorisiert sein
 - höchst priorisierte Items sollten nach Kosten/Nutzen (bang for your buck) geliefert werden
 
-###bang for your buck:
+####bang for your buck:
 - bang → buisness value (Geschäftswert)
 - buck → Kosten
 
-###guesstimate:
+####guesstimate:
 - Schätzung aus dem Bauch heraus
 
-###Story Points:
+####Story Points:
 - Technik für Aufwandsschätzung 
 - relative Größen (z.B. Fibonacci Zahlen)
 
-###Velocity:
+####Velocity:
 - Durchschnittswert der pro Sprint geschafften Points
 - gleiche Maßeinheit wie bei Story Points verwenden
 
-###Actionable Size:
+####Actionable Size:
 - handhabbare Größe, bezogen auf Items
 
 
