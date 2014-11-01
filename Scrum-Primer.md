@@ -1,7 +1,7 @@
 #Scrum Info
 
 
-###Scrum :
+####Scrum :
 - Entwicklunsg-Framework für iterative Projektentwicklug durch Teams
 - Entwicklung wird in Arbeitszyklen geteilt
     
