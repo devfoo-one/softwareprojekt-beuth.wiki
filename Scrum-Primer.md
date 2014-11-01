@@ -5,18 +5,18 @@
 - Entwicklunsg-Framework für iterative Projektentwicklug durch Teams
 - Entwicklung wird in Arbeitszyklen geteilt
     
-###Sprint:
+####Sprint:
 - Entwicklungszyklus
 - Sprintlänge wird zu Beginn festgelegt
 - alle Teams am gleichen Projekt, gleiche Sprintlänge
 - maximal 4 Wochen Sprintlänge (meistens 2 Wochen)
 - niemals Verlängerung, Sprints enden zu einem bestimmten Zeitpunkt egal ob fertig oder nicht
 
-###Crossfunctional Team: 
+####Crossfunctional Team: 
 - funktionsübergreifendes Entwickler Team
 - meistens 7 Personen
 
-###Items:
+####Items:
 - Kundenanforderungen(customer requirements) in priorisierter Liste
 - Items(Einträge) werden zu von Team am Anfang eines Sprints ausgewählt und zu einem Ziel zusammengefasst
 - während Sprint keine neuen Items hinzufügen
@@ -29,16 +29,16 @@ Scrum Team besteht aus 3 Parteien:
 - Team
 - Scrum Master
 
-###Product Owner (PO):
+####Product Owner (PO):
 - verantwortlich für:
--- Übertragung von Product Features in priorisierte Liste
+    + Übertragung von Product Features in priorisierte Liste
 -- Entscheidung wichtigste Items für nächsten Sprint
 -- Wert der Arbeit Return on Investment(ROI)
 - nur eine/n Product Owner
 - kann der Kunde sein oder ein interner Mitarbeiter der die Rolle stellvertretend für eine Zielgruppe übernimmt
 
-###Team:
--Entwicklungs-Team
+####Team:
+- Entwicklungs-Team
 - erstellt das vom PO vorgegebene Produkt
 - funktionsübergreifend, alle für das Produkt nötigen Expertisen sollten vorhanden sein
 - managed sich selbst
