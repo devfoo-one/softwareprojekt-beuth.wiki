@@ -2,7 +2,7 @@ Generelles
 ==========
 
 -	[[Codestyle|general_codestyle]]
--	[[ScrumPrimer|scrum_primer]]
+-	[[ScrumPrimer|Scrum Primer]]
 
 Technologien / Tools
 ====================
