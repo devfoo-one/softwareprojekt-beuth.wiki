@@ -3,6 +3,8 @@ meteor
 
 Grundlagen
 ----------
+-    call `meteor` in the bash in your porjectfolder --> meteor will start
+-    `Strg+C` in the bash --> stops running meteor
 
 -	`/server` code only runs on the server
 -	`/client` code only runs on the client
