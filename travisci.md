@@ -1,5 +1,5 @@
-TravisCI
-========
+Travis CI
+=========
 
 Grundlagen
 ----------
@@ -123,27 +123,62 @@ z.B:
 -	IRC
 -	HipChat
 
-travis-ci für meteor apps
--------------------------
+Laika
+-----
 
--	[JavaScript (with Node.js) - Documentation - Travis CI](http://docs.travis-ci.com/user/languages/javascript-with-nodejs/)
+-	[JavaScript (with Node.js) - Documentation - Travis CI](http://docs.travi- s-ci.com/user/languages/javascript-with-nodejs/)
 -	Unit Tests kann man via [Laika - Testing Framework for Meteor](http://arunoda.github.io/laika/) durchführen
+
+Unit Testing Framework für meteor Apps. Das hier scheint ein guter Einstieg zu sein: [Meteor.js in Action: Create an App, Test with Laika - Michael Herman](http://mherman.org/blog/2014/01/29/meteor-dot-js-in-action-create-an-app-test-with-laika/) ...
+
+### Vorraussetzungen
+
+-	für Laika-Tests legt man einen Ordner `/tests` an. In diesem werden die Tests ausgeführt.
+
+### Konfiguration in Travis CI
 
 ```yaml
 language: node_js
 node_js:
-    - "0.10"
+  - "0.10"
 before_install:
-    - "curl -L http://git.io/ejPSng | /bin/sh"
-script: meteor bundle build
+  - "curl -L http://git.io/3l-rRA | /bin/sh"
+services:
+  - mongodb
+env:
+  - LAIKA_OPTIONS="-t 5000"
 ```
 
-mit dem Teil hinter `script` kann man dann wohl einen Befehl ausführen
+### Beispiel
 
-Laika
------
+[Test Driven Development with Meteor - SitePoint](http://www.sitepoint.com/test-driven-development-with-meteor/)
 
-...
+```javascript
+var assert = require('assert');
+
+suite('Posts', function() {
+  ltest('using both client and the server', function(done, server, client) {
+    server.eval(function() {
+      Posts.find().observe({
+        added: addedNewPost
+      });
+
+      function addedNewPost(post) {
+        emit('post', post);
+      }
+    })
+
+    server.once('post', function(post) {
+      assert.equal(post.title, 'hello title');
+      done();
+    });
+
+    client.eval(function() {
+      Posts.insert({title: 'hello title'});
+    });
+  });
+})
+```
 
 Fragen
 ------
