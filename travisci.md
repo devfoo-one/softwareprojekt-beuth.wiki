@@ -5,6 +5,7 @@ Grundlagen
 ----------
 
 -	[travis-ci.org](https://travis-ci.org/) listet alle persönlichen public github repos auf
+-	getestet wird aktuell auf [Ubuntu 12.04 LTS VM](http://docs.travis-ci.com/user/ci-environment/)´s
 -	hinzufügen eines Repositorys:
 	-	aktivieren auf der travis-ci Website
 	-	hinzufügen eines `.travis.yml` Configfiles
@@ -18,32 +19,72 @@ Build Lifecycle
 
 ### Build Stages
 
-### 1. `before_install`
+Wenn ein Befehl innerhalb der Stages `before_install`, `install` oder `before_script` einen exit-code != 0 zurückgibt wird der Build als **errored** gekennzeichnet. Innerhalb der Stufe `script` als **failed**.
+
+### 1. before_install
 
 hier können zusätzliche Abhängigkeiten des Projekts wie z.B. Ubuntu Packages oder custom Services installiert werden.
 
-### 2. `install`
+> Use this to prepare the system to install prerequisites or dependencies`e.g. sudo apt-get update`
 
-### 3. `before_script`
+### 2. install
 
--	den Build für das Testen vorbereiten
+> Use this to install any prerequisites or dependencies necessary to run your build
 
-### 4. `script`
+Wenn man diesen Schritt überspringen will dann geht z.B.
 
-der eigentliche Test. Wenn diese Stage nicht explizit in `.travis.yml` konfiguriert wurde, tritt ein sprachspezifischer default in Kraft. z.B. werden node.js standardmäßig via `npm test` getestet
+`install: true`
 
-### 5. `after_success` or `after_failure`
+### 3. before_script und after_script
+
+Hier kann der Build auf das Testen vorbereitet werden bzw. `after_script` läuft direkt nach dem Test. In diesen Stages sind mehrere Befehle erlaubt:
+
+```yaml
+before_script: some_command
+after_script:  another_command
+```
+
+bzw.
+
+```yaml
+before_script:
+  - before_command_1
+  - before_command_2
+after_script:
+  - after_command_1
+  - after_command_2
+```
+
+#### before_script
+
+> Use this to prepare your build for testing e.g. copy database configurations, environment variables, etc.
+
+### 4. script
+
+> Default is specific to project language
+
+Hier findet der eigentliche Test statt. Wenn diese Stage nicht explizit in `.travis.yml` konfiguriert wurde, tritt ein sprachspezifischer default in Kraft. z.B. werden node.js standardmäßig via `npm test` getestet. Man kann hier z.B. scripte ausführen. Beispiel:
+
+```yaml
+script: ./script/ci/run_build.sh
+```
+
+oder
+
+```yaml
+script: "./run-tests.sh"
+```
+
+Wenn diese mit einem exitcode 0 abschließen dann war der Build erfolgreich. Das heißt hier kann man alles mögliche zum Testen verwenden.
+
+### 5. after_success or after_failure
 
 -	Sachen die getan werden sollen wenn der Build erfolgreich war oder failed
 -	`after_success` wäre z.B. Dokumentation generieren, deployen
 -	`after_failure` wäre z.B. Logs wegschicken
 
-### 6. `after_script`
-
-Wenn ein Befehl innerhalb der Stages `before_install`, `install` oder `before_script` einen exit-code != 0 zurückgibt wird der Build als **errored** gekennzeichnet. Innerhalb der Stufe `script` als **failed**.
-
-das `.travis.yml` file
-----------------------
+das .travis.yml file
+--------------------
 
 -	[.travis.yml file basics](http://docs.travis-ci.com/user/getting-started/#Step-three%3A-Add-.travis.yml-file-to-your-repository)
 -	hier wird das sprachspezifische Buildverhalten definiert
@@ -64,9 +105,26 @@ Beispiel:
 
 Neben den Stages gibt es hier noch weitere Optionen.
 
-### `services`
+### services
 
-### travis-ci für meteor apps
+[Services &amp; Database setup - Documentation - Travis CI](http://docs.travis-ci.com/user/database-setup/)
+
+### env
+
+[Travis CI: Environment Variables - Documentation](http://docs.travis-ci.com/user/environment-variables/)
+
+### notifications
+
+Hier können Benachrichtigungen konfiguriert werden. [Travis CI: Configuring Build Notifications - Documentation](http://docs.travis-ci.com/user/notifications/)
+
+z.B:
+
+-	E-Mail
+-	IRC
+-	HipChat
+
+travis-ci für meteor apps
+-------------------------
 
 -	[JavaScript (with Node.js) - Documentation - Travis CI](http://docs.travis-ci.com/user/languages/javascript-with-nodejs/)
 -	Unit Tests kann man via [Laika - Testing Framework for Meteor](http://arunoda.github.io/laika/) durchführen
