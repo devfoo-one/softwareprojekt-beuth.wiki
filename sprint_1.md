@@ -14,6 +14,23 @@ Fragen
 
 -	Pull Requests für merges Master-Branch benutzen
 
+#### Probleme
+
+##### verifizierter Account für heroku notwendig
+
+Daniel richtet einen ein. Wir sind Collaborators auf dem Projekt. Wenn wir einen API-Key benötigen dann wenden wir uns an Daniel.
+
+##### git Repo Integration
+
+Daniel war kein Collaborator, d.h. er konnte es nicht einrichten. Er ist jetzt Collaborator und kann es einrichten.
+
+### Notizen
+
+-	[Code Climate](https://codeclimate.com/)
+-	JIRA
+	-	"resolve issue" bedeutet erledigt ("Ich bin fertig")
+	-	"close issue" bedeutet "Alles ist fertig"
+
 ### 2. Sprint Retrospektive
 
 ### 3. Sprint Planung Sprint2
