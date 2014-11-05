@@ -153,31 +153,25 @@ env:
 
 [Test Driven Development with Meteor - SitePoint](http://www.sitepoint.com/test-driven-development-with-meteor/)
 
+***Was mir zu Laika fehlt ist ne ordentliche Dokumentation. Es soll wohl auf mocha aufgebaut sein, aber Ich hab jetzt noch nicht wirklich was zu der Syntax hier gefunden. Zumindest zum Emitter-Pattern gibt es hier was: [Node.js Events and EventEmitter - SitePoint](http://www.sitepoint.com/nodejs-events-and-eventemitter/)***
+
 ```javascript
 var assert = require('assert');
 
 suite('Posts', function() {
-  ltest('using both client and the server', function(done, server, client) {
+  test('in the server', function(done, server) {
     server.eval(function() {
-      Posts.find().observe({
-        added: addedNewPost
-      });
+      Posts.insert({title: 'hello title'});
+      var docs = Posts.find().fetch();
+      emit('docs', docs);
+    });
 
-      function addedNewPost(post) {
-        emit('post', post);
-      }
-    })
-
-    server.once('post', function(post) {
-      assert.equal(post.title, 'hello title');
+    server.once('docs', function(docs) {
+      assert.equal(docs.length, 1);
       done();
     });
-
-    client.eval(function() {
-      Posts.insert({title: 'hello title'});
-    });
   });
-})
+});
 ```
 
 Fragen
