@@ -173,7 +173,7 @@ Scrum Team besteht aus 3 Parteien:
 
 ####Stakeholder
 - jemand mit Interesse am Ergebnis des Projektes, weil er es bezahlt, einsetzen will, mitarbeitet etc.
-![interne / externe stakeholder](http://de.wikipedia.org/wiki/Stakeholder#mediaviewer/File:Stakeholder_in-ex.png)
+![interne / externe stakeholder](http://upload.wikimedia.org/wikipedia/commons/9/98/Stakeholder_in-ex.png)
 
 ####Timebox
 - festgelegter Zeitraum der normalerweise nicht verlängert werden kann(z.B. Sprint Länge)
