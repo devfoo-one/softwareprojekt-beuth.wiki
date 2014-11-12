@@ -391,3 +391,42 @@ Auf Seite 12 wird durch `mrt add bootstrap` ein [Atmosphere](https://atmospherej
 ```bash
 $ meteor add iron:router
 ```
+
+### Seite 122 Fehler beim Routing
+
+Der Code auf Seite 122 wirft folgenden Fehler:
+
+```
+Route dispatch never rendered. Did you forget to call this.next() in an onBeforeAction?
+```
+
+Grund dafür ist eine Änderung im `iron:router` Package seit Version 1.0. Der falsche Code lautet:
+
+```javascript
+var requireLogin = function(pause) {
+  if (!Meteor.user()) {
+    if (Meteor.loggingIn()) {
+      this.render(this.loadingTemplate);
+    } else {
+      this.render('accessDenied');
+    }
+    pause();
+  }
+}
+```
+
+richtig ist:
+
+```javascript
+var requireLogin = function() {
+  if (!Meteor.user()) {
+    if (Meteor.loggingIn()) {
+      this.render(this.loadingTemplate);
+    } else {
+      this.render('accessDenied');
+    }
+  } else {
+    this.next();
+  }
+}
+```
