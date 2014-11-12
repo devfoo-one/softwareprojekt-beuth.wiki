@@ -3,8 +3,11 @@ meteor
 
 Grundlagen
 ----------
--    call `meteor` in the bash in your porjectfolder --> meteor will start
--    `Strg+C` in the bash --> stops running meteor
+
+-	call `meteor` in the bash in your porjectfolder --> meteor will start
+-	`Strg+C` in the bash --> stops running meteor
+
+### Ordnerstruktur
 
 -	`/server` code only runs on the server
 -	`/client` code only runs on the client
@@ -151,6 +154,39 @@ return Posts.find({flagged: false, author: author});
 Meteor.subscribe('posts', 'bob-smith');
 ```
 
+### Absichern von Collections
+
+Zu Beginn eines Meteor-Projekts wird das Package `insecure` mit geladen. Das sorgt dafür dass es keine Einschränkungen beim `insert()` in eine Collection gibt. Dies kann durch
+
+```bash
+meteor remove insecure
+```
+
+entfernt werden. Sinn davon ist es z.B. nur eingeloggten Usern die Möglichkeit zu geben Collections zu verändern. Hier ein Bespiel:
+
+```javascript
+Posts = new Meteor.Collection('posts');
+
+Posts.allow({
+  insert: function(userId, doc) {
+    // only allow posting if you are logged in
+    return !! userId;
+  }
+});
+```
+
+-	`Posts.allow()` erhält ein Objekt mit Optionen
+-	`function(userId, doc)` wird hier beim Insert aufgerufen
+
+	-	wenn diese Funktion `true` liefert dann darf inserted werden
+	-	`userId` ist die ID des eingeloggten Users
+	-	`doc` ist das Element welches inserted werden soll
+	-	das `!!` ist sowas wie ein TypeCast auf boolean (erst wird durch `!userId` getestet ob sie `false` ist, dann wird durch `!!userId` getestet ob sie `true` ist. Macht man wohl so um sicherzustellen dass hier definitiv ein Boolean zurückkommt.)
+
+### weitere Notizen zu Collections
+
+-	`Collection.insert(...)` returns the generated id
+
 Routing
 -------
 
@@ -279,6 +315,10 @@ Ok, jetzt wirds magisch. Im obrigen Beispiel wurde ja eine dynamische Route defi
 
 einen Link zur `postPage` erzeugen lässt **erkennt der Router automatisch das dafür wohl eine `id` benötigt wird und schaut im geladenen Datenkontext der `postPage` nach!**
 
+### weitere Notizen zu Routing
+
+-	`Router.go()` kann verwendet werden [um den Browser auf eine andere Seite umzulenken](https://github.com/EventedMind/iron-router/blob/devel/Guide.md#using-javascript)
+
 Sessions
 --------
 
@@ -305,7 +345,21 @@ Deps.autorun(function() {
 });
 ```
 
-wird immer ausgeführt wenn sich an einer beteiligten Datenquelle etwas ändert.
+wird immer ausgeführt wenn sich an einer beteiligten Datenquelle etwas ändert. Es macht wohl Sinn das ganze in `Meteor.startup(function(){...})` zu kapseln, da dieser Code erst ausgeführt wird wenn alles geladen ist (und auch sichergestellt ist dass eventuelle Collections geladen sind.)
+
+User Accounts
+-------------
+
+Durch das hinzufügen des `accounts` packages legt Meteor eine neue Collection namens `Meteor.users` an. Zum Registrieren von Usern gibt es ein gefühltes Kilo an Packages auf atmospherejs. Im Tutorial wird `mrt:accounts-ui-bootstrap-dropdown` verwendet. Dies kann dann via `{{> loginButtons}}` überall ins Template eingebaut werden und bringt alle Funktionalitäten zum Login und zum erstellen eines neuen Accounts mit. Im Beispiel sieht dass dann auf der Javascript Konsole so aus:
+
+```javascript
+Meteor.users.findOne();
+Object {_id: "EirZiT75izQ44L47n", username: "tom"}
+Meteor.user(); //gibt das aktuell eingeloggte Nutzerobjekt zurück
+Object {_id: "EirZiT75izQ44L47n", username: "tom"}
+```
+
+Das `accounts` Package published *nur* den aktuellen Nutzer automatisch. Das bedeutet für den aktuellen Client sieht es immer so aus als ob `Meteor.users.find().count()` nur `1` ist. (Macht ja auch Sinn, ansonsten könnte jeder Client alle User durchschauen). In der mongodb selber findet man allerdings via `db.users.find().count()` die korrekte Anzahl der User heraus.
 
 ---
 
