@@ -17,7 +17,13 @@ Um die **Develop Branch** einzurichten wird folgendes getan: - einer der Entwick
 
 Wenn man nun ein neues Feature entwickeln möchte, erstellt man sich eine eigene Branch für dieses Feature und lässt es auf der develop branch basieren: - `git checkout -b some-feature develop`
 
-Es kann also ganz normal auf dieser Branch entwickelt werden: - `git status` - `git add <some-file>` - `git commit`
+Es kann also ganz normal auf dieser Branch entwickelt werden: 
+- `git status`
+- `git add <some-file>` 
+- `git commit`
+     
+Ein Branch ist nicht für andere verfügbar, bis du diesen in dein entferntes Repository hochlädst:
+- `git push origin <branch> `
 
 ![Feature Branches](https://de.atlassian.com/git/images/tutorials/collaborating/comparing-workflows/gitflow-workflow/03.svg)
 
