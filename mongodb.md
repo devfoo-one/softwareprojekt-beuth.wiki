@@ -1,6 +1,11 @@
 MongoDB
 =======
 
+Cheatsheet
+----------
+Gegenüberstellung von MongoDB und SQL Befehlen: http://docs.mongodb.org/manual/reference/sql-comparison/
+
+
 Benutzung
 ---------
 
