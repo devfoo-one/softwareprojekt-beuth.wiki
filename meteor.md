@@ -18,6 +18,15 @@ Grundlagen
 
 > everything else runs on server and client
 
+### wo speichert meteor seine MongoDB?
+
+Die Datenbank liegt unter `.meteor/local/db`. Änderungen werden allerdings nicht von git erkannt weil meteor selbstständig eine `.gitignore` anlegt:
+
+```
+    # .meteor/.gitignore
+    local
+```
+
 Templates
 ---------
 
