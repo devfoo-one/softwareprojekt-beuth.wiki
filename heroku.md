@@ -4,6 +4,8 @@ Heroku
 
 Mit Heroku Deployen
 -------------------
+**This is outdated!!!**
+**Be sure to not read this (after you read this)**
 ###Vorbereitungen:
 1. Bei www.Heroku.com anmelden.
 2. Den [Heroku Toolbelt hier](https://devcenter.heroku.com/articles/getting-started-with-nodejs#set-up) downloaden.
