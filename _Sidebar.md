@@ -1,35 +1,35 @@
 Generelles
 ==========
 
--	\[[Codestyle|general_codestyle]]
--	\[[ScrumPrimer|Scrum Primer]]
--	\[[Git - Workflow|workflow]]
--	\[[Git Magic]]
+-	[[Codestyle|general_codestyle]]
+-	[[ScrumPrimer|Scrum Primer]]
+-	[[Git - Workflow|workflow]]
+-	[[Git Magic]]
 
 Technologien / Tools
 ====================
 
 ### meteor
 
--	\[[generelles|meteor]]
--	\[[Blaze|meteor_blaze]]
+-	[[generelles|meteor]]
+-	[[Blaze|meteor_blaze]]
 
 #### Lösungen
 
--	\[[dynamisches Modal|meteor-dynamic_modal]]
+-	[[dynamisches Modal|meteor-dynamic_modal]]
 
 ### etc
 
--	\[[NodeJS|nodejs]]
--	\[[MongoDB|mongodb]]
--	\[[TravisCI|travisci]]
--	\[[Heroku|heroku]]
--	\[[verwendete atmosphere Packages|atmosphere]]
+-	[[NodeJS|nodejs]]
+-	[[MongoDB|mongodb]]
+-	[[TravisCI|travisci]]
+-	[[Heroku|heroku]]
+-	[[verwendete atmosphere Packages|atmosphere]]
 
 Sprints
 =======
 
--	\[[Sprint 0|sprint_0]]
--	\[[Sprint 1|sprint_1]]
--	\[[Sprint 2|sprint_2]]
--	\[[Sprint 3|sprint_3]]
+-	[[Sprint 0|sprint_0]]
+-	[[Sprint 1|sprint_1]]
+-	[[Sprint 2|sprint_2]]
+-	[[Sprint 3|sprint_3]]
