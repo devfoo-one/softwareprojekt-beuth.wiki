@@ -11,12 +11,12 @@ Diese Applikation ist eine Web App und läuft in einem Browser.
 ##Meteor
 - Meteor Version 1.0 
 
-[[Infos zum Framework|meteor]]
+- [[Infos zum Framework|meteor]]
 
-[[Verwendete Packages|atmosphere]]
+- [[Verwendete Packages|atmosphere]]
 
 ##Heroku
-[[Heroku-Wiki|heroku]]
+- [[Heroku-Wiki|heroku]]
 
 ##TravisCi
-[[Travis-Wiki|travisci]]
+- [[Travis-Wiki|travisci]]
