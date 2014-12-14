@@ -5,6 +5,7 @@ Generelles
 -	[[ScrumPrimer|Scrum Primer]]
 -	[[Git - Workflow|workflow]]
 -	[[Git Magic]]
+-       [[Ordner Struktur]]
 
 Technologien / Tools
 ====================
