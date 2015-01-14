@@ -7,6 +7,7 @@ Generelles
 -	[[Git Magic]]
 -       [[Ordner Struktur]]
 -       [[Entwicklungsumgebung]]
+-[[Definition of Done|dod]]
 
 Technologien / Tools
 ====================
