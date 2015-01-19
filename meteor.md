@@ -11,6 +11,7 @@ Grundlagen
 
 -	`/server` code only runs on the server
 -	`/client` code only runs on the client
+	-	`/client/compatibility` JavaScript libraries that rely on variables declared with var at the top level being exported as globals.
 -	`/lib` gets loaded before anything else
 -	`/public` static assets (images, fonts ...)
 -	`/private` static assets, server only
