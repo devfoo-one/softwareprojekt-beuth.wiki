@@ -23,6 +23,5 @@ Codestyle
 Organisatorisches
 -----------------
 
--	JIRA Tickets schließen
-	-	alle Anforderungen erfüllt?
+-	JIRA Tickets nach erfolgtem Merge schließen
 -	Pull Requests stellen und jemand anders merged diese nach Kontrolle
